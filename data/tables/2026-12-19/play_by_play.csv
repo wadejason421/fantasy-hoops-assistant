@@ -1,0 +1,32 @@
+gameId,actionNumber,orderNumber,period,clock,timeActual,teamId,teamTricode,personId,playerName,playerNameI,actionType,subType,descriptor,qualifiers,x,y,xLegacy,yLegacy,shotDistance,side,isFieldGoal,shotResult,pointsTotal,scoreHome,scoreAway,possession,assistPersonId,assistPlayerNameInitial,assistTotal,description
+0022600396,2,915251,1,12:00,2026-12-19T23:10:12.172Z,,,,,,period,start,,startperiod,,,,,,,0,,,0,0,0,,,,Period Start
+0022600396,4,915756,1,12:00,2026-12-19T23:10:12.182Z,1610612766,CHA,1628960,Allen,G. Allen,jumpball,recovered,startperiod,,,,,,,,0,,,0,0,1610612766,,,,Jump Ball M. Diabaté vs. D. Clingan: Tip to G. Allen
+0022600396,7,1917155,1,11:40,2026-12-19T23:10:32.210Z,1610612766,CHA,1628960,Allen,G. Allen,3pt,Jump Shot,,,70.67553191489361,22.346000000000004,-138,223,26.252,right,1,Missed,,0,0,1610612766,,,,MISS G. Allen 26' 3PT
+0022600396,8,2017153,1,11:38,2026-12-19T23:10:34.210Z,1610612757,POR,1630166,Avdija,D. Avdija,rebound,defensive,,,,,,,,,0,,,0,0,1610612757,,,,D. Avdija REBOUND (Off:0 Def:1)
+0022600396,9,2763204,1,11:23,2026-12-19T23:10:49.131Z,1610612757,POR,1629630,Morant,J. Morant,3pt,Jump Shot,,,24.4531914893617,85.03999999999999,-175,177,24.93,left,1,Made,3,0,3,1610612757,1630166,D. Avdija,1,J. Morant 24' 3PT  (3 PTS) (D. Avdija 1 AST)
+0022600396,11,3585902,1,11:06,2026-12-19T23:11:05.585Z,1610612766,CHA,1641706,Miller,B. Miller,2pt,Layup,driving finger roll,pointsinthepaint,93.29468085106383,49.912,0,11,1.054,right,1,Made,2,2,3,1610612766,,,,B. Miller driving finger roll Layup (2 PTS)
+0022600396,12,4463152,1,10:49,2026-12-19T23:11:23.130Z,1610612757,POR,1629630,Morant,J. Morant,2pt,Jump Shot,driving floating,pointsinthepaint,8.895744680851053,48.06199999999999,10,31,3.259,left,1,Made,5,2,5,1610612757,,,,J. Morant driving floating Jump Shot (5 PTS)
+0022600396,13,5291556,1,10:32,2026-12-19T23:11:39.698Z,1610612766,CHA,1631217,Diabaté,M. Diabaté,turnover,bad pass,,,,,,,,,0,,,2,5,1610612766,,,,M. Diabaté bad pass TURNOVER (1 TO)
+0022600396,14,5291557,1,10:32,2026-12-19T23:11:39.698Z,1610612757,POR,1642270,Clingan,D. Clingan,steal,,,,,,,,,,0,,,2,5,1610612757,,,,D. Clingan STEAL (1 STL)
+0022600396,15,5607804,1,10:26,2026-12-19T23:11:46.023Z,1610612757,POR,1630166,Avdija,D. Avdija,2pt,Layup,running reverse,fromturnover|pointsinthepaint|fastbreak,6.1244680851064,52.432,-12,5,1.317,left,1,Missed,,2,5,1610612757,,,,MISS D. Avdija running reverse Layup
+0022600396,16,5657804,1,10:25,2026-12-19T23:11:47.023Z,1610612766,CHA,1629675,Reid,N. Reid,rebound,defensive,,,,,,,,,0,,,2,5,1610612766,,,,N. Reid REBOUND (Off:0 Def:1)
+0022600396,17,6057754,1,10:17,2026-12-19T23:11:55.022Z,1610612766,CHA,1628960,Allen,G. Allen,2pt,Jump Shot,driving floating,pointsinthepaint,87.21489361702127,46.046,-20,68,7.051,right,1,Made,2,4,5,1610612766,1629675,N. Reid,1,G. Allen 7' driving floating Jump Shot (2 PTS) (N. Reid 1 AST)
+0022600396,19,6957753,1,9:59,2026-12-19T23:12:13.022Z,1610612757,POR,1630166,Avdija,D. Avdija,3pt,Jump Shot,,,30.085106382978722,27.22,114,230,25.693,left,1,Missed,,4,5,1610612757,,,,MISS D. Avdija 25' 3PT
+0022600396,20,7027202,1,9:57,2026-12-19T23:12:14.411Z,1610612766,CHA,1629632,White,C. White,rebound,defensive,,,,,,,,,0,,,4,5,1610612766,,,,C. White REBOUND (Off:0 Def:1)
+0022600396,21,7377203,1,9:50,2026-12-19T23:12:21.411Z,1610612766,CHA,1628960,Allen,G. Allen,3pt,Jump Shot,,,89.53936170212766,3.353999999999999,-233,46,23.769,right,1,Missed,,4,5,1610612766,,,,MISS G. Allen 3PT
+0022600396,22,7524902,1,9:47,2026-12-19T23:12:24.365Z,1610612766,CHA,,,,rebound,offensive,,team,,,,,,,0,,,4,5,1610612766,,,,TEAM offensive REBOUND
+0022600396,25,8306952,1,9:47,2026-12-19T23:12:40.006Z,1610612766,CHA,1629632,White,C. White,substitution,out,,,,,,,,,0,,,4,5,1610612766,,,,SUB out: C. White
+0022600396,24,8306953,1,9:47,2026-12-19T23:12:40.006Z,1610612766,CHA,203471,Schröder,D. Schröder,substitution,in,,,,,,,,,0,,,4,5,1610612766,,,,SUB in: D. Schröder
+0022600396,26,9132110,1,9:46,2026-12-19T23:12:56.509Z,1610612766,CHA,203471,Schröder,D. Schröder,turnover,bad pass,,,,,,,,,0,,,4,5,1610612766,,,,D. Schröder bad pass TURNOVER (1 TO)
+0022600396,27,9132111,1,9:46,2026-12-19T23:12:56.509Z,1610612757,POR,1630166,Avdija,D. Avdija,steal,,,,,,,,,,0,,,4,5,1610612757,,,,D. Avdija STEAL (1 STL)
+0022600396,28,9311062,1,9:43,2026-12-19T23:13:00.088Z,1610612757,POR,1630166,Avdija,D. Avdija,foul,offensive,,,,,,,,,0,,,4,5,1610612757,,,,D. Avdija offensive FOUL (1 PF)
+0022600396,30,9311552,1,9:43,2026-12-19T23:13:00.098Z,1610612757,POR,1630166,Avdija,D. Avdija,turnover,offensive foul,,,,,,,,,0,,,4,5,1610612757,,,,D. Avdija offensive foul TURNOVER (1 TO)
+0022600396,31,11159802,1,9:23,2026-12-19T23:13:37.063Z,1610612766,CHA,1629675,Reid,N. Reid,3pt,Jump Shot,,fromturnover,72.73191489361702,19.319999999999993,-153,204,25.51,right,1,Missed,,4,5,1610612766,,,,MISS N. Reid 25' 3PT
+0022600396,32,11259802,1,9:21,2026-12-19T23:13:39.063Z,1610612757,POR,1643257,Kent,J. Kent,rebound,defensive,,,,,,,,,0,,,4,5,1610612757,,,,J. Kent REBOUND (Off:0 Def:1)
+0022600396,33,11625215,1,9:14,2026-12-19T23:13:46.371Z,1610612766,CHA,1641706,Miller,B. Miller,foul,personal,shooting,2freethrow,,,,,,,0,,,4,5,1610612757,,,,B. Miller shooting personal FOUL (1 PF) (Morant 2 FT)
+0022600396,35,13027251,1,9:14,2026-12-19T23:14:14.412Z,1610612757,POR,1629630,Morant,J. Morant,freethrow,1 of 2,,,,,,,,,0,Made,6,4,6,1610612757,,,,J. Morant Free Throw 1 of 2 (6 PTS)
+0022600396,36,13676501,1,9:14,2026-12-19T23:14:27.397Z,1610612757,POR,1629630,Morant,J. Morant,freethrow,2 of 2,,,,,,,,,0,Made,7,4,7,1610612757,,,,J. Morant Free Throw 2 of 2 (7 PTS)
+0022600396,37,14786852,1,8:53,2026-12-19T23:14:49.604Z,1610612766,CHA,1641706,Miller,B. Miller,2pt,Jump Shot,fadeaway,pointsinthepaint,93.65212765957448,64.702,74,7,7.386,right,1,Missed,,4,7,1610612766,,,,MISS B. Miller 7' fadeaway Shot
+0022600396,38,14836852,1,8:52,2026-12-19T23:14:50.604Z,1610612757,POR,1642270,Clingan,D. Clingan,rebound,defensive,,,,,,,,,0,,,4,7,1610612757,,,,D. Clingan REBOUND (Off:0 Def:1)
+0022600396,39,15086857,1,8:47,2026-12-19T23:14:55.604Z,1610612757,POR,1643257,Kent,J. Kent,3pt,Jump Shot,,fastbreak,3.9787234042553195,2.680000000000007,237,-15,23.708,left,1,Missed,,4,7,1610612757,,,,MISS J. Kent 3PT
+0022600396,40,15186852,1,8:45,2026-12-19T23:14:57.604Z,1610612766,CHA,1629675,Reid,N. Reid,rebound,defensive,,,,,,,,,0,,,4,7,1610612766,,,,N. Reid REBOUND (Off:0 Def:2)
