@@ -1,0 +1,13 @@
+date,gameId,scope,team,player,personId,minutes,possessions,offensiveRating,defensiveRating,netRating,pace,trueShootingPercentage,effectiveFieldGoalPercentage,usagePercentage,assistToTurnover
+2026-12-28,0022600458,TEAM,NOP,,,,8.0,87.5,121.5,-34.0,101.0,43.8,43.8,,0.0
+2026-12-28,0022600458,PLAYER,NOP,Michael Porter Jr.,1629008,4.25,,,,,,150.0,150.0,12.5,
+2026-12-28,0022600458,PLAYER,NOP,Zion Williamson,1629627,4.25,,,,,,0.0,0.0,0.0,
+2026-12-28,0022600458,PLAYER,NOP,DeAndre Jordan,201599,4.25,,,,,,0.0,0.0,12.5,
+2026-12-28,0022600458,PLAYER,NOP,Jalen Green,1630224,4.25,,,,,,33.3,33.3,37.5,
+2026-12-28,0022600458,PLAYER,NOP,Jeremiah Fears,1642847,4.25,,,,,,33.3,33.3,37.5,
+2026-12-28,0022600458,TEAM,TOR,,,,9.9,121.5,87.5,34.0,101.0,55.1,60.0,,0.0
+2026-12-28,0022600458,PLAYER,TOR,RJ Barrett,1629628,4.25,,,,,,33.3,33.3,27.6,
+2026-12-28,0022600458,PLAYER,TOR,Collin Murray-Boyles,1642867,4.25,,,,,,50.0,50.0,18.4,
+2026-12-28,0022600458,PLAYER,TOR,Jakob Poeltl,1627751,4.25,,,,,,100.0,100.0,27.6,
+2026-12-28,0022600458,PLAYER,TOR,Ja'Kobe Walter,1642266,4.25,,,,,,0.0,0.0,0.0,
+2026-12-28,0022600458,PLAYER,TOR,Immanuel Quickley,1630193,4.25,,,,,,34.7,50.0,26.5,
